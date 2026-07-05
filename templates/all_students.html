@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<div class = "result-card">
+    <h1>Database</h1>
+    <table>
+        <tr><th>Name</th><th>Enrollment Number</th><th>Stream</th><th>Major</th><th>Blood Group</th></tr>
+        {% for s in students %}
+            <tr><td>{{s.name}}</td><td>{{s.enrollment_number}}</td><td>{{s.stream}}</td><td>{{s.major}}</td><td>{{s.blood_group}}</td></tr>
+        {% endfor %}
+    </table>
+</div>
+{% endblock %} 

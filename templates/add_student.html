@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<form action="/add_student" method="POST">
+    <input name="name" placeholder="Enter Name">
+    <input name="enrollment_number" placeholder="Enter Enrollment Number">
+    <input name="stream" placeholder="Enter Stream">
+    <input name="major" placeholder="Enter Major">
+    <input name="blood_group" placeholder="Enter Blood Group">
+    <button>Save</button>
+</form>
+{% endblock %}

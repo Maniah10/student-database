@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+    <h1>Search for a Student</h1>
+    <form action="/search" method="GET">
+        <input name="id" placeholder="Enter Student ID">
+        <button>Search</button><button><i class="bi bi-search"></i></button>
+    </form>
+    <div class="result-card">
+        {% if student %}
+            {% if student is string %}
+                {{ student }}
+            {% else %}
+                <p>Name: {{ student.name }}</p>
+                <p>Enrollment No: {{ student.enrollment_number }}</p>
+                <p>Stream: {{ student.stream }}</p>
+                <p>Major: {{ student.major }}</p>
+                <p>Blood Group: {{ student.blood_group }}</p>
+            {% endif %}
+        {% endif %}
+    </div>
+{% endblock %}

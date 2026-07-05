@@ -1,0 +1,5 @@
+Arun,1000001,Computer Science & Engineering,Information Technology,A+
+Aman,1000002,Computer Science & Engineering,Computer Science,B+
+Vihan,1000003,Computer Science & Engineering,Mechanical Engineering,AB+
+Andy,1000004,Computer Science & Engineering,Electrical Engineering,O+
+Dhruv,1000005,Computer Science & Engineering,Bio Technology,A+
